@@ -1,502 +1,7 @@
 {
-  "last_successful_run": "2026-12-19T10:14:29.412163Z",
+  "last_successful_run": "2026-12-20T10:19:30.619735Z",
   "email_reporting": {
     "history": [
-      {
-        "run_date": "2026-11-28",
-        "vertical_counts": {
-          "Product Management": 10,
-          "Project Management": 7,
-          "CXO / Executive Leadership": 10,
-          "AI / ML": 3,
-          "Data Science": 2,
-          "Finance": 8,
-          "HR": 6,
-          "Cybersecurity": 2,
-          "Digital Transformation": 5,
-          "Senior Management": 1,
-          "General Management": 5,
-          "Strategy Leadership": 9
-        },
-        "jobs": [
-          {
-            "vertical": "Product Management",
-            "job_title": "Sr. Product Manager - Case Management",
-            "apply_link": "https://in.linkedin.com/jobs/view/sr-product-manager-case-management-at-ebay-4459228865",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/sr-product-manager-case-management-at-ebay-4459228865",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Product Management",
-            "job_title": "Sr. Product Manager-Tech, Amazon Supply Chain Services",
-            "apply_link": "https://in.linkedin.com/jobs/view/sr-product-manager-tech-amazon-supply-chain-services-at-amazon-4494639089",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/sr-product-manager-tech-amazon-supply-chain-services-at-amazon-4494639089",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Product Management",
-            "job_title": "Product Head,Voice AI",
-            "apply_link": "https://in.linkedin.com/jobs/view/product-head-voice-ai-at-exotel-4489267447",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/product-head-voice-ai-at-exotel-4489267447",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Product Management",
-            "job_title": "General Manager - Customer Interaction Suite",
-            "apply_link": "https://in.linkedin.com/jobs/view/general-manager-customer-interaction-suite-at-tata-communications-4493757531",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/general-manager-customer-interaction-suite-at-tata-communications-4493757531",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Product Management",
-            "job_title": "Head of Product",
-            "apply_link": "https://in.linkedin.com/jobs/view/head-of-product-at-elxer-communications-private-limited-4495893441",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/head-of-product-at-elxer-communications-private-limited-4495893441",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Product Management",
-            "job_title": "Senior Product Manager, Insurance",
-            "apply_link": "https://in.linkedin.com/jobs/view/senior-product-manager-insurance-at-phonepe-4469710479",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-product-manager-insurance-at-phonepe-4469710479",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Product Management",
-            "job_title": "Product Lead, Analytics",
-            "apply_link": "https://in.linkedin.com/jobs/view/product-lead-analytics-at-rippling-4479805999",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/product-lead-analytics-at-rippling-4479805999",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Product Management",
-            "job_title": "VP, Product",
-            "apply_link": "https://in.linkedin.com/jobs/view/vp-product-at-securonix-4492419937",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/vp-product-at-securonix-4492419937",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Product Management",
-            "job_title": "Principal Forward Deployed Product Manager",
-            "apply_link": "https://in.linkedin.com/jobs/view/principal-forward-deployed-product-manager-at-atlassian-4495252573",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/principal-forward-deployed-product-manager-at-atlassian-4495252573",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Product Management",
-            "job_title": "Staff Product Manager",
-            "apply_link": "https://in.linkedin.com/jobs/view/staff-product-manager-at-onetrust-4468250606",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/staff-product-manager-at-onetrust-4468250606",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Project Management",
-            "job_title": "SoC Program Manager",
-            "apply_link": "https://in.linkedin.com/jobs/view/soc-program-manager-at-cscale-4478817095",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/soc-program-manager-at-cscale-4478817095",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Project Management",
-            "job_title": "Delivery Manager I",
-            "apply_link": "https://in.linkedin.com/jobs/view/delivery-manager-i-at-ust-4448749567",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/delivery-manager-i-at-ust-4448749567",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Project Management",
-            "job_title": "PROGRAM MANAGER L2",
-            "apply_link": "https://in.linkedin.com/jobs/view/program-manager-l2-at-wipro-4495886971",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/program-manager-l2-at-wipro-4495886971",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Project Management",
-            "job_title": "Senior Project Manager (Non-ERP Applications)",
-            "apply_link": "https://in.linkedin.com/jobs/view/senior-project-manager-non-erp-applications-at-swits-digital-private-limited-4495573598",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-project-manager-non-erp-applications-at-swits-digital-private-limited-4495573598",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Project Management",
-            "job_title": "Senior Project Manager",
-            "apply_link": "https://in.linkedin.com/jobs/view/senior-project-manager-at-cushman-wakefield-4470282096",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-project-manager-at-cushman-wakefield-4470282096",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Project Management",
-            "job_title": "Senior Program Manager, Global Catalog Operations",
-            "apply_link": "https://in.linkedin.com/jobs/view/senior-program-manager-global-catalog-operations-at-amazon-4485265571",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-program-manager-global-catalog-operations-at-amazon-4485265571",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Project Management",
-            "job_title": "Senior Technical Program Manager \u2013 EDA & Engineering Applications",
-            "apply_link": "https://in.linkedin.com/jobs/view/senior-technical-program-manager-%E2%80%93-eda-engineering-applications-at-lattice-semiconductor-4495591985",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-technical-program-manager-%E2%80%93-eda-engineering-applications-at-lattice-semiconductor-4495591985",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "CXO / Executive Leadership",
-            "job_title": "Generative AI Reporting Solutions SVP",
-            "apply_link": "https://in.linkedin.com/jobs/view/generative-ai-reporting-solutions-svp-at-citi-4486911676",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/generative-ai-reporting-solutions-svp-at-citi-4486911676",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "CXO / Executive Leadership",
-            "job_title": "Chief Executive Officer (CEO) \u2013 for returning founders and founding-team members",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-executive-officer-ceo-%E2%80%93-for-returning-founders-and-founding-team-members-at-blue-genes-research-bgr-4493890213",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-executive-officer-ceo-%E2%80%93-for-returning-founders-and-founding-team-members-at-blue-genes-research-bgr-4493890213",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "CXO / Executive Leadership",
-            "job_title": "Chief Executive Officer (CEO) & AI DeepTech Co-Founder (Capital Investment is Mandatory)",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-executive-officer-ceo-ai-deeptech-co-founder-capital-investment-is-mandatory-at-futraint-workforce-tech-private-limited-4492609389",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-executive-officer-ceo-ai-deeptech-co-founder-capital-investment-is-mandatory-at-futraint-workforce-tech-private-limited-4492609389",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "CXO / Executive Leadership",
-            "job_title": "Chief Executive Officer",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-executive-officer-at-kishori-global-hospital-4493863817",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-executive-officer-at-kishori-global-hospital-4493863817",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "CXO / Executive Leadership",
-            "job_title": "L12 \u2013 CHIEF OPERATING OFFICER \u2013 RCO",
-            "apply_link": "https://in.linkedin.com/jobs/view/l12-%E2%80%93-chief-operating-officer-%E2%80%93-rco-at-wonder-worth-solutions-4492438685",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/l12-%E2%80%93-chief-operating-officer-%E2%80%93-rco-at-wonder-worth-solutions-4492438685",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "CXO / Executive Leadership",
-            "job_title": "Chief Operating Officer",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-operating-officer-at-9m-india-limited-4495301464",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-operating-officer-at-9m-india-limited-4495301464",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "CXO / Executive Leadership",
-            "job_title": "CEO / Business Head \u2013 Cement Industry",
-            "apply_link": "https://in.linkedin.com/jobs/view/ceo-business-head-%E2%80%93-cement-industry-4493864931",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/ceo-business-head-%E2%80%93-cement-industry-4493864931",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "CXO / Executive Leadership",
-            "job_title": "Chief Technology Officer - Physical AI",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-technology-officer-physical-ai-at-awign-4489543843",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-technology-officer-physical-ai-at-awign-4489543843",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "CXO / Executive Leadership",
-            "job_title": "Chief Technology Officer",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-technology-officer-at-venture-studio-capital-llp-4495372120",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-technology-officer-at-venture-studio-capital-llp-4495372120",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "CXO / Executive Leadership",
-            "job_title": "Chief Digital Officer, Power",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-digital-officer-power-at-vedanta-power-4489022657",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-digital-officer-power-at-vedanta-power-4489022657",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "AI / ML",
-            "job_title": "Director - Machine Learning Engineering",
-            "apply_link": "https://in.linkedin.com/jobs/view/director-machine-learning-engineering-at-capital-one-4495899891",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/director-machine-learning-engineering-at-capital-one-4495899891",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "AI / ML",
-            "job_title": "Applied AI ML Director - Head of AI & Data Science",
-            "apply_link": "https://in.linkedin.com/jobs/view/applied-ai-ml-director-head-of-ai-data-science-at-jpmorganchase-4494654860",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/applied-ai-ml-director-head-of-ai-data-science-at-jpmorganchase-4494654860",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "AI / ML",
-            "job_title": "Manager, AI Engineering",
-            "apply_link": "https://in.linkedin.com/jobs/view/manager-ai-engineering-at-ford-motor-company-4496033160",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/manager-ai-engineering-at-ford-motor-company-4496033160",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Data Science",
-            "job_title": "Senior Data Scientist",
-            "apply_link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-anblicks-4494626063",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-anblicks-4494626063",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Data Science",
-            "job_title": "Senior Lead Data Scientist",
-            "apply_link": "https://in.linkedin.com/jobs/view/senior-lead-data-scientist-at-4flow-4470471071",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-lead-data-scientist-at-4flow-4470471071",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Finance",
-            "job_title": "Financial Planning & Analysis Lead_106469",
-            "apply_link": "https://in.linkedin.com/jobs/view/financial-planning-analysis-lead-106469-at-mycareernet-4493099245",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/financial-planning-analysis-lead-106469-at-mycareernet-4493099245",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Finance",
-            "job_title": "Manager, FP&A",
-            "apply_link": "https://in.linkedin.com/jobs/view/manager-fp-a-at-zinnia-4495309033",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/manager-fp-a-at-zinnia-4495309033",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Finance",
-            "job_title": "FP&A Manager",
-            "apply_link": "https://in.linkedin.com/jobs/view/fp-a-manager-at-fresenius-medical-care-4479584053",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/fp-a-manager-at-fresenius-medical-care-4479584053",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Finance",
-            "job_title": "FP&A Manager",
-            "apply_link": "https://in.linkedin.com/jobs/view/fp-a-manager-at-acca-careers-4495801650",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/fp-a-manager-at-acca-careers-4495801650",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Finance",
-            "job_title": "VP Finance, Global Business Services",
-            "apply_link": "https://in.linkedin.com/jobs/view/vp-finance-global-business-services-at-ul-solutions-4466941347",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/vp-finance-global-business-services-at-ul-solutions-4466941347",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Finance",
-            "job_title": "Financial Planning & Analysis (FP&A) Manager",
-            "apply_link": "https://in.linkedin.com/jobs/view/financial-planning-analysis-fp-a-manager-at-emapta-global-4495550924",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/financial-planning-analysis-fp-a-manager-at-emapta-global-4495550924",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Finance",
-            "job_title": "Manager, FP&A, Finance & Accounting, Bangalore",
-            "apply_link": "https://in.linkedin.com/jobs/view/manager-fp-a-finance-accounting-bangalore-at-cytiva-4493830561",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/manager-fp-a-finance-accounting-bangalore-at-cytiva-4493830561",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Finance",
-            "job_title": "Manager FP&A -",
-            "apply_link": "https://in.linkedin.com/jobs/view/manager-fp-a-at-gmr-group-4494670393",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/manager-fp-a-at-gmr-group-4494670393",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "HR",
-            "job_title": "Global Director of People and Culture",
-            "apply_link": "https://in.linkedin.com/jobs/view/global-director-of-people-and-culture-at-cin7-4486444465",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/global-director-of-people-and-culture-at-cin7-4486444465",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "HR",
-            "job_title": "SR HR MANAGER",
-            "apply_link": "https://in.linkedin.com/jobs/view/sr-hr-manager-at-weatherford-4495589333",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/sr-hr-manager-at-weatherford-4495589333",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "HR",
-            "job_title": "Human Resources Manager",
-            "apply_link": "https://in.linkedin.com/jobs/view/human-resources-manager-at-nambiar-builders-4496028155",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/human-resources-manager-at-nambiar-builders-4496028155",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "HR",
-            "job_title": "Senior HR Manager, Site HRBP",
-            "apply_link": "https://in.linkedin.com/jobs/view/senior-hr-manager-site-hrbp-at-moog-inc-4488126961",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-hr-manager-site-hrbp-at-moog-inc-4488126961",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "HR",
-            "job_title": "Head Human Resources (PSS08098)",
-            "apply_link": "https://in.linkedin.com/jobs/view/head-human-resources-pss08098-at-personnel-search-services-group-4466822958",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/head-human-resources-pss08098-at-personnel-search-services-group-4466822958",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "HR",
-            "job_title": "Chief Human Resources Officer",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-human-resources-officer-at-dr-care-homeopathy-4489318476",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-human-resources-officer-at-dr-care-homeopathy-4489318476",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Cybersecurity",
-            "job_title": "Head of Information Security",
-            "apply_link": "https://in.linkedin.com/jobs/view/head-of-information-security-at-agnikul-cosmos-4495351970",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/head-of-information-security-at-agnikul-cosmos-4495351970",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Cybersecurity",
-            "job_title": "Chief Information Security Officer (CISO)",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-information-security-officer-ciso-at-idox-4495817873",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-information-security-officer-ciso-at-idox-4495817873",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Digital Transformation",
-            "job_title": "Manager, Technology Transformation Advisory, DTS - Global Capability Center",
-            "apply_link": "https://in.linkedin.com/jobs/view/manager-technology-transformation-advisory-dts-global-capability-center-at-alvarez-marsal-4474585791",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/manager-technology-transformation-advisory-dts-global-capability-center-at-alvarez-marsal-4474585791",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Digital Transformation",
-            "job_title": "Business & AI Transformation Consultant",
-            "apply_link": "https://in.linkedin.com/jobs/view/business-ai-transformation-consultant-at-cargill-4485896875",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/business-ai-transformation-consultant-at-cargill-4485896875",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Digital Transformation",
-            "job_title": "Head - Digital Transformation",
-            "apply_link": "https://in.linkedin.com/jobs/view/head-digital-transformation-at-nextenti-tech-private-limited-4495558870",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/head-digital-transformation-at-nextenti-tech-private-limited-4495558870",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Digital Transformation",
-            "job_title": "Senior Associate, Change Management - Global Capability Center",
-            "apply_link": "https://in.linkedin.com/jobs/view/senior-associate-change-management-global-capability-center-at-alvarez-marsal-4495287617",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-associate-change-management-global-capability-center-at-alvarez-marsal-4495287617",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Digital Transformation",
-            "job_title": "Senior Manager- Digital Transformation - GO/JC/4841/2026",
-            "apply_link": "https://in.linkedin.com/jobs/view/senior-manager-digital-transformation-go-jc-4841-2026-at-golden-opportunities-4479380552",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-manager-digital-transformation-go-jc-4841-2026-at-golden-opportunities-4479380552",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Senior Management",
-            "job_title": "Senior Director of Operations",
-            "apply_link": "https://in.linkedin.com/jobs/view/senior-director-of-operations-at-taskus-4494219470",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-director-of-operations-at-taskus-4494219470",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "General Management",
-            "job_title": "Business Operations Manager - Telco",
-            "apply_link": "https://in.linkedin.com/jobs/view/business-operations-manager-telco-at-one97-communications-limited-4433586509",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/business-operations-manager-telco-at-one97-communications-limited-4433586509",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "General Management",
-            "job_title": "General Manager",
-            "apply_link": "https://in.linkedin.com/jobs/view/general-manager-at-blynk-virtual-technologies-4494245446",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/general-manager-at-blynk-virtual-technologies-4494245446",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "General Management",
-            "job_title": "General Manager",
-            "apply_link": "https://in.linkedin.com/jobs/view/general-manager-at-corefit-plus-4495002265",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/general-manager-at-corefit-plus-4495002265",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "General Management",
-            "job_title": "General Manager Operations",
-            "apply_link": "https://in.linkedin.com/jobs/view/general-manager-operations-at-flow-interio-private-limited-4494935946",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/general-manager-operations-at-flow-interio-private-limited-4494935946",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "General Management",
-            "job_title": "Manager Retail Operations",
-            "apply_link": "https://in.linkedin.com/jobs/view/manager-retail-operations-at-puma-group-4471107114",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/manager-retail-operations-at-puma-group-4471107114",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Strategy Leadership",
-            "job_title": "Specialist - M&A and Strategic Finance",
-            "apply_link": "https://in.linkedin.com/jobs/view/specialist-m-a-and-strategic-finance-at-darwinbox-4486889409",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/specialist-m-a-and-strategic-finance-at-darwinbox-4486889409",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Strategy Leadership",
-            "job_title": "Manager - Corporate Development & IR",
-            "apply_link": "https://in.linkedin.com/jobs/view/manager-corporate-development-ir-at-sharechat-4493397793",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/manager-corporate-development-ir-at-sharechat-4493397793",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Strategy Leadership",
-            "job_title": "Senior Manager - Strategic Projects & Corporate Development",
-            "apply_link": "https://in.linkedin.com/jobs/view/senior-manager-strategic-projects-corporate-development-at-taksh-group-4495080897",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-manager-strategic-projects-corporate-development-at-taksh-group-4495080897",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Strategy Leadership",
-            "job_title": "Associate Director - Transformation and Strategy",
-            "apply_link": "https://in.linkedin.com/jobs/view/associate-director-transformation-and-strategy-at-tiaa-4452374633",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/associate-director-transformation-and-strategy-at-tiaa-4452374633",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Strategy Leadership",
-            "job_title": "Chief of Staff",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-of-staff-at-certinal-4490710296",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-of-staff-at-certinal-4490710296",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Strategy Leadership",
-            "job_title": "Chief of Staff",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-of-staff-at-d-d-healthcare-4495356923",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-of-staff-at-d-d-healthcare-4495356923",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Strategy Leadership",
-            "job_title": "Chief Of Staff",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-of-staff-at-leapswitch-networks-4493869006",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-of-staff-at-leapswitch-networks-4493869006",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Strategy Leadership",
-            "job_title": "Chief of Staff - Day Shift",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-of-staff-day-shift-at-good-health-company-4495073614",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-of-staff-day-shift-at-good-health-company-4495073614",
-            "publisher": "LinkedIn"
-          },
-          {
-            "vertical": "Strategy Leadership",
-            "job_title": "Chief of Staff to the CTO",
-            "apply_link": "https://in.linkedin.com/jobs/view/chief-of-staff-to-the-cto-at-exotel-4489583243",
-            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-of-staff-to-the-cto-at-exotel-4489583243",
-            "publisher": "LinkedIn"
-          }
-        ]
-      },
       {
         "run_date": "2026-11-29",
         "vertical_counts": {
@@ -10003,6 +9508,389 @@
             "job_title": "Chief of Staff - Product & Strategy with a Bank",
             "apply_link": "https://in.linkedin.com/jobs/view/chief-of-staff-product-strategy-with-a-bank-at-the-premier-consultants-recruitment-company-4504316980",
             "company_apply_url": "https://in.linkedin.com/jobs/view/chief-of-staff-product-strategy-with-a-bank-at-the-premier-consultants-recruitment-company-4504316980",
+            "publisher": "LinkedIn"
+          }
+        ]
+      },
+      {
+        "run_date": "2026-12-20",
+        "vertical_counts": {
+          "Product Management": 0,
+          "Project Management": 6,
+          "CXO / Executive Leadership": 4,
+          "AI / ML": 1,
+          "Data Science": 3,
+          "Finance": 9,
+          "HR": 2,
+          "Cybersecurity": 5,
+          "Digital Transformation": 3,
+          "Senior Management": 3,
+          "General Management": 6,
+          "Strategy Leadership": 10
+        },
+        "jobs": [
+          {
+            "vertical": "Project Management",
+            "job_title": "Technical Project Manager",
+            "apply_link": "https://in.linkedin.com/jobs/view/technical-project-manager-at-adp-4502531474",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/technical-project-manager-at-adp-4502531474",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Project Management",
+            "job_title": "Central PMO Manager",
+            "apply_link": "https://in.linkedin.com/jobs/view/central-pmo-manager-at-m-g-india-4501197144",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/central-pmo-manager-at-m-g-india-4501197144",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Project Management",
+            "job_title": "Sr. Project Manager / Project Manager - Flare Systems | Heavy Engineering | Oil & Gas | Pressure Vessels",
+            "apply_link": "https://in.linkedin.com/jobs/view/sr-project-manager-project-manager-flare-systems-heavy-engineering-oil-gas-pressure-vessels-at-zeeco-inc-4504340668",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/sr-project-manager-project-manager-flare-systems-heavy-engineering-oil-gas-pressure-vessels-at-zeeco-inc-4504340668",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Project Management",
+            "job_title": "Sr. Technical Program Manager, Amazon Business",
+            "apply_link": "https://in.linkedin.com/jobs/view/sr-technical-program-manager-amazon-business-at-amazon-4503231987",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/sr-technical-program-manager-amazon-business-at-amazon-4503231987",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Project Management",
+            "job_title": "Senior Manager, Program Management",
+            "apply_link": "https://in.linkedin.com/jobs/view/senior-manager-program-management-at-cubic-transportation-systems-4503449022",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-manager-program-management-at-cubic-transportation-systems-4503449022",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Project Management",
+            "job_title": "Google Workspace Delivery Manager",
+            "apply_link": "https://in.linkedin.com/jobs/view/google-workspace-delivery-manager-at-google-4486500586",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/google-workspace-delivery-manager-at-google-4486500586",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "CXO / Executive Leadership",
+            "job_title": "Chief Executive Officer",
+            "apply_link": "https://in.linkedin.com/jobs/view/chief-executive-officer-at-iigj-lab-a-project-of-gjepc-4497734947",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-executive-officer-at-iigj-lab-a-project-of-gjepc-4497734947",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "CXO / Executive Leadership",
+            "job_title": "Chief Technology Officer",
+            "apply_link": "https://in.linkedin.com/jobs/view/chief-technology-officer-at-head-hunter-india-4503373231",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-technology-officer-at-head-hunter-india-4503373231",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "CXO / Executive Leadership",
+            "job_title": "Chief Technology Officer",
+            "apply_link": "https://in.linkedin.com/jobs/view/chief-technology-officer-at-talentiser-4497502904",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-technology-officer-at-talentiser-4497502904",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "CXO / Executive Leadership",
+            "job_title": "Chief Technology Officer",
+            "apply_link": "https://in.linkedin.com/jobs/view/chief-technology-officer-at-mom-trading-company-4504320612",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-technology-officer-at-mom-trading-company-4504320612",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "AI / ML",
+            "job_title": "Vice President of Technology",
+            "apply_link": "https://in.linkedin.com/jobs/view/vice-president-of-technology-at-alchemy-job-4503073429",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/vice-president-of-technology-at-alchemy-job-4503073429",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Data Science",
+            "job_title": "Manager - Business Analytics",
+            "apply_link": "https://in.linkedin.com/jobs/view/manager-business-analytics-at-sanofi-4495845263",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/manager-business-analytics-at-sanofi-4495845263",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Data Science",
+            "job_title": "Manager, Business Intelligence, FTV - Experience",
+            "apply_link": "https://in.linkedin.com/jobs/view/manager-business-intelligence-ftv-experience-at-amazon-4503245545",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/manager-business-intelligence-ftv-experience-at-amazon-4503245545",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Data Science",
+            "job_title": "Director Analytics",
+            "apply_link": "https://in.linkedin.com/jobs/view/director-analytics-at-jiohotstar-4502096516",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/director-analytics-at-jiohotstar-4502096516",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Finance",
+            "job_title": "Sr. Manager - Finance and Accounts",
+            "apply_link": "https://in.linkedin.com/jobs/view/sr-manager-finance-and-accounts-at-waterscience-4499981401",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/sr-manager-finance-and-accounts-at-waterscience-4499981401",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Finance",
+            "job_title": "Manager, FP&A",
+            "apply_link": "https://in.linkedin.com/jobs/view/manager-fp-a-at-zinnia-4495309033",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/manager-fp-a-at-zinnia-4495309033",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Finance",
+            "job_title": "Financial Plan & Analysis Manager",
+            "apply_link": "https://in.linkedin.com/jobs/view/financial-plan-analysis-manager-at-accenture-services-pvt-ltd-4503394851",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/financial-plan-analysis-manager-at-accenture-services-pvt-ltd-4503394851",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Finance",
+            "job_title": "Director of Finance",
+            "apply_link": "https://in.linkedin.com/jobs/view/director-of-finance-at-hyatt-regency-4501728284",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/director-of-finance-at-hyatt-regency-4501728284",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Finance",
+            "job_title": "Senior Manager- Business Finance",
+            "apply_link": "https://in.linkedin.com/jobs/view/senior-manager-business-finance-at-swiggy-4501885783",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-manager-business-finance-at-swiggy-4501885783",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Finance",
+            "job_title": "Senior Finance Lead",
+            "apply_link": "https://in.linkedin.com/jobs/view/senior-finance-lead-at-noora-health-4503746008",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-finance-lead-at-noora-health-4503746008",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Finance",
+            "job_title": "Senior Manager - Finance",
+            "apply_link": "https://in.linkedin.com/jobs/view/senior-manager-finance-at-coinswitch-4501338569",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-manager-finance-at-coinswitch-4501338569",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Finance",
+            "job_title": "Chief Financial Officer (CFO)",
+            "apply_link": "https://in.linkedin.com/jobs/view/chief-financial-officer-cfo-at-neuraleap-group-4503353134",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-financial-officer-cfo-at-neuraleap-group-4503353134",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Finance",
+            "job_title": "Chief Financial Officer - Consumer/Startups/D2C",
+            "apply_link": "https://in.linkedin.com/jobs/view/chief-financial-officer-consumer-startups-d2c-at-native-4497156051",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-financial-officer-consumer-startups-d2c-at-native-4497156051",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "HR",
+            "job_title": "People & Culture Lead AMEA",
+            "apply_link": "https://in.linkedin.com/jobs/view/people-culture-lead-amea-at-siemens-healthineers-4499154031",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/people-culture-lead-amea-at-siemens-healthineers-4499154031",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "HR",
+            "job_title": "Head of Human Resources",
+            "apply_link": "https://in.linkedin.com/jobs/view/head-of-human-resources-at-beyond-mentor-4503368942",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/head-of-human-resources-at-beyond-mentor-4503368942",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Cybersecurity",
+            "job_title": "Security Engineer, G&A Solutions Engineering",
+            "apply_link": "https://in.linkedin.com/jobs/view/security-engineer-g-a-solutions-engineering-at-apple-4501878146",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/security-engineer-g-a-solutions-engineering-at-apple-4501878146",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Cybersecurity",
+            "job_title": "Specialist, Cybersecurity",
+            "apply_link": "https://in.linkedin.com/jobs/view/specialist-cybersecurity-at-nationwide-4502403519",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/specialist-cybersecurity-at-nationwide-4502403519",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Cybersecurity",
+            "job_title": "Sr Manager, Information Security",
+            "apply_link": "https://in.linkedin.com/jobs/view/sr-manager-information-security-4502020539",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/sr-manager-information-security-4502020539",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Cybersecurity",
+            "job_title": "Sr AVP, Cyber Security Lead",
+            "apply_link": "https://in.linkedin.com/jobs/view/sr-avp-cyber-security-lead-at-revantage-a-blackstone-portfolio-company-4467739126",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/sr-avp-cyber-security-lead-at-revantage-a-blackstone-portfolio-company-4467739126",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Cybersecurity",
+            "job_title": "Head OT - Cyber Security",
+            "apply_link": "https://in.linkedin.com/jobs/view/head-ot-cyber-security-at-adani-enterprises-limited-4425490614",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/head-ot-cyber-security-at-adani-enterprises-limited-4425490614",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Digital Transformation",
+            "job_title": "Business & AI Transformation Consultant",
+            "apply_link": "https://in.linkedin.com/jobs/view/business-ai-transformation-consultant-at-cargill-4485896875",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/business-ai-transformation-consultant-at-cargill-4485896875",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Digital Transformation",
+            "job_title": "I&P GN - SC&E \u2013 Connected Twins \u2013 Manager- Process Excellence-PE",
+            "apply_link": "https://in.linkedin.com/jobs/view/i-p-gn-sc-e-%E2%80%93-connected-twins-%E2%80%93-manager-process-excellence-pe-at-accenture-services-pvt-ltd-4503608255",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/i-p-gn-sc-e-%E2%80%93-connected-twins-%E2%80%93-manager-process-excellence-pe-at-accenture-services-pvt-ltd-4503608255",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Digital Transformation",
+            "job_title": "Organizational Change Management-Senior Manager",
+            "apply_link": "https://in.linkedin.com/jobs/view/organizational-change-management-senior-manager-at-ey-4491307631",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/organizational-change-management-senior-manager-at-ey-4491307631",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Senior Management",
+            "job_title": "Senior Director - Global Engineering",
+            "apply_link": "https://in.linkedin.com/jobs/view/senior-director-global-engineering-at-emerson-4487255483",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-director-global-engineering-at-emerson-4487255483",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Senior Management",
+            "job_title": "Senior Director of Operations",
+            "apply_link": "https://in.linkedin.com/jobs/view/senior-director-of-operations-at-taskus-4494219470",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-director-of-operations-at-taskus-4494219470",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Senior Management",
+            "job_title": "Senior Director, SystemC & Virtual Platform Engineering",
+            "apply_link": "https://in.linkedin.com/jobs/view/senior-director-systemc-virtual-platform-engineering-at-renesas-electronics-4490319935",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-director-systemc-virtual-platform-engineering-at-renesas-electronics-4490319935",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "General Management",
+            "job_title": "General Manager-The Westin Mumbai Garden City",
+            "apply_link": "https://in.linkedin.com/jobs/view/general-manager-the-westin-mumbai-garden-city-at-westin-hotels-resorts-4504119857",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/general-manager-the-westin-mumbai-garden-city-at-westin-hotels-resorts-4504119857",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "General Management",
+            "job_title": "General Manager Operations",
+            "apply_link": "https://in.linkedin.com/jobs/view/general-manager-operations-at-ags-health-4502956818",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/general-manager-operations-at-ags-health-4502956818",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "General Management",
+            "job_title": "General Manager, HIEX Morjim",
+            "apply_link": "https://in.linkedin.com/jobs/view/general-manager-hiex-morjim-at-ihg-hotels-resorts-4499970726",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/general-manager-hiex-morjim-at-ihg-hotels-resorts-4499970726",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "General Management",
+            "job_title": "Operations Manager",
+            "apply_link": "https://in.linkedin.com/jobs/view/operations-manager-at-u-s-bank-4503769866",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/operations-manager-at-u-s-bank-4503769866",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "General Management",
+            "job_title": "Business Head",
+            "apply_link": "https://in.linkedin.com/jobs/view/business-head-at-sp-transaction-hub-technology-private-limited-4502589764",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/business-head-at-sp-transaction-hub-technology-private-limited-4502589764",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "General Management",
+            "job_title": "Business Head",
+            "apply_link": "https://in.linkedin.com/jobs/view/business-head-at-imperial-money-pvt-ltd-4503327587",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/business-head-at-imperial-money-pvt-ltd-4503327587",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Strategy Leadership",
+            "job_title": "USI-EH27-Consulting-FT-GBS-Finance Operations Transformation-Consultant, Strategy, Growth, and Transformation",
+            "apply_link": "https://in.linkedin.com/jobs/view/usi-eh27-consulting-ft-gbs-finance-operations-transformation-consultant-strategy-growth-and-transformation-at-deloitte-4477514751",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/usi-eh27-consulting-ft-gbs-finance-operations-transformation-consultant-strategy-growth-and-transformation-at-deloitte-4477514751",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Strategy Leadership",
+            "job_title": "Senior Strategy Consultant",
+            "apply_link": "https://in.linkedin.com/jobs/view/senior-strategy-consultant-at-rusk-media-4502013022",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/senior-strategy-consultant-at-rusk-media-4502013022",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Strategy Leadership",
+            "job_title": "Associate Director, GCC Strategy & Operations",
+            "apply_link": "https://in.linkedin.com/jobs/view/associate-director-gcc-strategy-operations-at-qualcomm-4495316423",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/associate-director-gcc-strategy-operations-at-qualcomm-4495316423",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Strategy Leadership",
+            "job_title": "USI-EH27-Consulting-FT-GBS-Finance Operations Transformation-Senior Consultant, Strategy, Growth, and Transformation",
+            "apply_link": "https://in.linkedin.com/jobs/view/usi-eh27-consulting-ft-gbs-finance-operations-transformation-senior-consultant-strategy-growth-and-transformation-at-deloitte-4479395235",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/usi-eh27-consulting-ft-gbs-finance-operations-transformation-senior-consultant-strategy-growth-and-transformation-at-deloitte-4479395235",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Strategy Leadership",
+            "job_title": "Chief of Staff",
+            "apply_link": "https://in.linkedin.com/jobs/view/chief-of-staff-at-r2r-consultants-llp-4503358710",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-of-staff-at-r2r-consultants-llp-4503358710",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Strategy Leadership",
+            "job_title": "Chief Of Staff - Technology & AI Transformation",
+            "apply_link": "https://in.linkedin.com/jobs/view/chief-of-staff-technology-ai-transformation-at-amagi-4496116255",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-of-staff-technology-ai-transformation-at-amagi-4496116255",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Strategy Leadership",
+            "job_title": "VP - Growth",
+            "apply_link": "https://in.linkedin.com/jobs/view/vp-growth-at-2070-health-4503456244",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/vp-growth-at-2070-health-4503456244",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Strategy Leadership",
+            "job_title": "Chief of Staff",
+            "apply_link": "https://in.linkedin.com/jobs/view/chief-of-staff-at-frnd-4502631511",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-of-staff-at-frnd-4502631511",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Strategy Leadership",
+            "job_title": "Deputy Chief of Staff",
+            "apply_link": "https://in.linkedin.com/jobs/view/deputy-chief-of-staff-at-raheja-solar-food-processing-4504365537",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/deputy-chief-of-staff-at-raheja-solar-food-processing-4504365537",
+            "publisher": "LinkedIn"
+          },
+          {
+            "vertical": "Strategy Leadership",
+            "job_title": "Chief of Staff ( Role to be based in India)",
+            "apply_link": "https://in.linkedin.com/jobs/view/chief-of-staff-role-to-be-based-in-india-at-applied-materials-4492629906",
+            "company_apply_url": "https://in.linkedin.com/jobs/view/chief-of-staff-role-to-be-based-in-india-at-applied-materials-4492629906",
             "publisher": "LinkedIn"
           }
         ]
